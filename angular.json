@@ -29,6 +29,9 @@
         },
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "prebundle": false
+          },
           "configurations": {
             "production": { "buildTarget": "2026-globus-overview:build:production" },
             "development": { "buildTarget": "2026-globus-overview:build:development" }
